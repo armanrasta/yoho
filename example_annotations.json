@@ -1,0 +1,10 @@
+{
+  "audio1.wav": [
+    ["start_time", "end_time", "class_id", "confidence"],
+    [1.2, 2.5, 0, 1.0],
+    [3.1, 4.0, 2, 1.0]
+  ],
+  "audio2.wav": [
+    [0.5, 1.8, 1, 1.0]
+  ]
+}
